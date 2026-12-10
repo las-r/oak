@@ -1,5 +1,5 @@
 # Oak
-A minimal, language-independant AST backend.
+A minimal, language-independent AST backend.
 
 ## Getting Started
 ```sh
