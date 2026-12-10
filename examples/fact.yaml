@@ -1,0 +1,37 @@
+- set:
+    - fact
+    - func:
+        - - n
+        - - if:
+              - bin:
+                  - <=
+                  - get:
+                      - n
+                  - lit: 1
+              - - ret:
+                    - get:
+                        - n
+              - []
+          - ret:
+              - bin:
+                  - "*"
+                  - get:
+                      - n
+                  - call:
+                      - get:
+                          - fact
+                      - - bin:
+                            - "-"
+                            - get:
+                                - n
+                            - lit: 1
+- call:
+    - get:
+        - print
+    - - call:
+          - get:
+              - fact
+          - - call:
+                - get:
+                    - intinput
+                - - lit: "Enter n for n!: "
