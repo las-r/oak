@@ -3,8 +3,10 @@ A minimal, language-independent AST backend.
 
 ## Getting Started
 ```sh
+pip install git+https://github.com/las-r/oak
 python oak.py <yourfile.(json|yaml)>
 ```
+
 Evaluating YAML files requires `pyyaml`:
 ```sh
 pip install pyyaml
@@ -31,7 +33,7 @@ The only exception to this structure is `lit` (literal), which takes in a single
 It's generally recommended to use YAML to store raw asts, since it's more readable and compact than JSON, though JSON is easier for a parser to target.
 
 ## Nodeset
-```
+```yaml
 - { "lit": V }               Literal
 - { "set": [n, x*] }         Variable set
 - { "get": [n] }             Variable get
