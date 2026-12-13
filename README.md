@@ -13,7 +13,7 @@ pip install pyyaml
 ## Storage and Evaluation
 Oak ASTs are stored as lists of nodes. The evaluator can parse from a JSON file or YAML file.
 
-### Node Strucutre
+### Node Structure
 The basic node structure can be represented as:
 ```json
 { "type": [arg1, arg2, ...] }
