@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oak"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = ["pyyaml"]
+
+[project.scripts]
+oak = "oak.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["oak*"]

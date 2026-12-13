@@ -140,7 +140,10 @@ def evaluate(ast, env):
     [e(n, env) for n in ast]
 
 # main
-if __name__ == "__main__":
+def main():
+    if len(sys.argv) < 2:
+        raise SystemExit("Usage: oak <file>")
+
     file = sys.argv[1]
     _, ext = os.path.splitext(file)
     ext = ext.lower()
@@ -155,3 +158,6 @@ if __name__ == "__main__":
     env = Env()
     env.update([["print", print], ["intinput", lambda v: int(input(v))]])
     evaluate(ast, env)
+
+if __name__ == "__main__":
+    main()
