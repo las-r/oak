@@ -28,7 +28,7 @@ or in YAML:
     - ...
 ```
 
-The only exception to this structure is `lit` (literal), which takes in a single raw value. Also note that some node types will take lists of nodes as arguments (see `if`, `loop`, `func`, or `call`)
+The only exception to this structure are `lit`, which takes in a single raw value, along with `break` and `cont`, which take in nothing. Also note that some node types will take lists of nodes as arguments (see `if`, `loop`, `func`, or `call`)
 
 It's generally recommended to use YAML to store raw asts, since it's more readable and compact than JSON, though JSON is easier for a parser to target.
 
